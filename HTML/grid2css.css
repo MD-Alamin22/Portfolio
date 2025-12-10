@@ -1,0 +1,30 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.grid-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    font-size: 1.3em;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Individual box colors */
+.sun   { background: #FFD600; }   /* Yellow */
+.moon  { background: #B0BEC5; }   /* Silver */
+.star  { background: #FF8A65; }   /* Orange */
+.sky   { background: #64B5F6; }   /* Blue */
+.cloud { background: #E0E0E0; }   /* Light Gray */
+.rain  { background: #00B8D4; }   /* Aqua */
