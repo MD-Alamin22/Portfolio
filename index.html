@@ -15,16 +15,17 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 </head>
 
-<body>
+<!-- Added padding-top to body so the fixed navbar doesn't cover the top of the site -->
+<body style="padding-top: 76px;">
 <header>
-  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
   <div class="container-fluid">
     <a class="navbar-brand fs-1 fruktur-regular" href="#">Md.Alamin</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-3">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-3 text-center">
         <li class="nav-item">
           <a class="nav-link fruktur-regular" href="#home">Home</a>
         </li>
@@ -46,26 +47,31 @@
 </nav>
 
 </header>
-<section id="home" class="hero-section" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <h1 class="hero-title fruktur-regular">Hi, I'm <span class="highlight fruktur-regular">Md.Alamin</span>.</h1>
-                    <h2 class="hero-subtitle">Information & Communication Technology Student</h2>
-                    <div class="hero-buttons">
-                        <a href="#project" class="btn btn-primary">View My Work</a>
-                       <a href="cv.pdf" download class="btn btn-secondary">Download Resume</a>
+
+<!-- Made Hero section responsive using Bootstrap Grid -->
+<section id="home" class="hero-section py-5" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
+            <div class="container hero-container py-5">
+                <div class="row align-items-center text-center text-lg-start flex-column-reverse flex-lg-row">
+                    <div class="col-lg-7 hero-content mt-4 mt-lg-0">
+                        <h1 class="hero-title fruktur-regular display-4">Hi, I'm <span class="highlight fruktur-regular text-primary">Md.Alamin</span>.</h1>
+                        <h2 class="hero-subtitle fs-4 mb-4 text-secondary">Information & Communication Technology Student</h2>
+                        <div class="hero-buttons d-flex gap-3 justify-content-center justify-content-lg-start">
+                            <a href="#project" class="btn btn-primary px-4 py-2 rounded-pill">View My Work</a>
+                           <a href="cv.pdf" download class="btn btn-secondary px-4 py-2 rounded-pill">Download Resume</a>
+                        </div>
                     </div>
-                </div>
-                <div class="hero-image-container">
-                    <img src="image/WhatsApp Image 2025-12-09 at 18.53.14_fc780a84.jpg" alt="..." class="hero-img">
+                    <div class="col-lg-5 hero-image-container text-center">
+                        <!-- Added inline styles to ensure the image looks good on mobile and desktop -->
+                        <img src="image/WhatsApp Image 2025-12-09 at 18.53.14_fc780a84.jpg" alt="..." class="hero-img img-fluid shadow-lg rounded" style="max-width: 300px; width: 100%;">
+                    </div>
                 </div>
             </div>
         </section>
 
-<section class="about my-5" id="about" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
+<section class="about py-5" id="about" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
   
   <div class="container mb-5">
-    <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="500">About me</h1>
+    <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="300">About me</h1>
     <hr class="w-50 m-auto mt-4">
   </div>
 
@@ -76,11 +82,11 @@
         <div class="card border-0 shadow-lg overflow-hidden rounded-4">
           <div class="row g-0">
             
-            <div class="col-md-5 position-relative" style="min-height: 400px;">
+            <!-- Removed absolute positioning so the image stacks perfectly on mobile -->
+            <div class="col-md-5 bg-dark" style="min-height: 400px;">
               <img src="image/Screenshot 2025-12-10 151423.png" 
-                   class="img-fluid w-100 h-100 object-fit-cover position-absolute top-0 start-0 " data-aos="zoom-in-right"data-aos-offset="500"
+                   class="img-fluid w-100 h-100 object-fit-cover" data-aos="zoom-in-right" data-aos-offset="300"
                    alt="Profile Image">
-              <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-10 d-md-none"></div>
             </div>
 
             <div class="col-md-7 p-4 p-lg-5 d-flex flex-column justify-content-center bg-white">
@@ -90,10 +96,10 @@
               </h2>
               
               <h3 class="lead mb-4">
-               Hi! I’m Md. Alamin, a passionate and dedicated student currently pursuing a Bachelor of Science in Engineering (B.Sc. Engg.) in the Department of Information and Communication Technology (ICT) at Mawlana Bhashani Science and Technology University (MBSTU).
-               I’m currently in my 4th year, 1st semester.
+                Hi! I’m Md. Alamin, a passionate and dedicated student currently pursuing a Bachelor of Science in Engineering (B.Sc. Engg.) in the Department of Information and Communication Technology (ICT) at Mawlana Bhashani Science and Technology University (MBSTU).
+                I’m currently in my 4th year, 1st semester.
               </h3>
-      
+       
               <div class="d-flex flex-wrap align-items-center gap-3">
                 
                 <div class="d-flex gap-2">
@@ -113,7 +119,7 @@
                 </div>
                 
                 <a href="#contact" class="btn btn-dark rounded-pill px-4">
-                   Contact
+                    Contact
                 </a>
               </div>
 
@@ -151,102 +157,101 @@
  
 </section>
 
-<section class="about my-5" id="education" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
-<div class="container">
-  <h1 class="text-center fruktur-regular"data-aos="zoom-out-down" data-aos-offset="500">Education</h1><hr class="w-50 m-auto my-4">
+<section class="education py-5" id="education" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
+<div class="container mb-5">
+  <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="300">Education</h1><hr class="w-50 m-auto my-4">
 </div>
-<div class="row g-4">
-            <div class="col-md-4">
-                <div class="list-group list-group-flush rounded-3 shadow-sm bg-white overflow-hidden" id="list-tab" role="tablist">
-                    
-                    <a class="list-group-item list-group-item-action active p-4 border-0 border-start border-4 border-primary" id="list-uni-list" data-bs-toggle="list" href="#list-uni" role="tab" aria-controls="list-uni">
-                        <div class="d-flex w-100 justify-content-between align-items-center">
-                            <h5 class="mb-1 fw-bold">University</h5>
-                            <span class="badge bg-light text-dark rounded-pill border">Running</span>
-                        </div>
-                        <p class="mb-1 small opacity-75">Bachelor's Degree</p>
-                    </a>
-                    
-                    <a class="list-group-item list-group-item-action p-4 border-0 border-start border-4 border-transparent" id="list-college-list" data-bs-toggle="list" href="#list-college" role="tab" aria-controls="list-college">
-                        <div class="d-flex w-100 justify-content-between align-items-center">
-                            <h5 class="mb-1 fw-bold text-dark">College</h5>
-                            <span class="badge bg-light text-dark rounded-pill border">2019-21</span>
-                        </div>
-                        <p class="mb-1 small opacity-75">Higher Secondary</p>
-                    </a>
-                    
-                    <a class="list-group-item list-group-item-action p-4 border-0 border-start border-4 border-transparent" id="list-school-list" data-bs-toggle="list" href="#list-school" role="tab" aria-controls="list-school">
-                         <div class="d-flex w-100 justify-content-between align-items-center">
-                            <h5 class="mb-1 fw-bold text-dark">School</h5>
-                            <span class="badge bg-light text-dark rounded-pill border">2014-19</span>
-                        </div>
-                        <p class="mb-1 small opacity-75">Secondary Education</p>
-                    </a>
-                </div>
-            </div>
-
-            <div class="col-md-8">
-                <div class="tab-content p-4 p-md-5 bg-white rounded-3 shadow-sm h-100">
-                    
-                    <div class="tab-pane fade show active" id="list-uni" role="tabpanel" aria-labelledby="list-uni-list">
-                        <div class="p-4 mb-4 bg-primary-subtle rounded-3 border-start border-primary border-4">
-                             <h3 class="fw-bold text-primary mb-2">B.Sc. in Information And Communication Technology</h3>
-                             <h5 class="text-dark mb-0">Mawlana Bhashani Science And Technology University</h5>
-                        </div>
-
-                        <div class="ps-2">
-                            
-                            <hr class="my-4 text-muted opacity-25">
-                            
-                            <h6 class="fw-bold text-uppercase text-secondary ls-wider small mb-3">Key Achievements</h6>
-                            <div class="d-flex align-items-start mb-3">
-                                <div class="me-3 mt-1 text-primary fw-bold">✓</div>
-                                <div>CGPA: 3.76 / 4.0</div>
+<div class="container">
+    <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="list-group list-group-flush rounded-3 shadow-sm bg-white overflow-hidden" id="list-tab" role="tablist">
+                        
+                        <a class="list-group-item list-group-item-action active p-3 p-lg-4 border-0 border-start border-4 border-primary" id="list-uni-list" data-bs-toggle="list" href="#list-uni" role="tab" aria-controls="list-uni">
+                            <div class="d-flex w-100 justify-content-between align-items-center">
+                                <h5 class="mb-1 fw-bold fs-6 fs-lg-5">University</h5>
+                                <span class="badge bg-light text-dark rounded-pill border">Running</span>
                             </div>
-                        </div>
-                    </div>
-                    
-                    <div class="tab-pane fade" id="list-college" role="tabpanel" aria-labelledby="list-college-list">
-                        <div class="p-4 mb-4 bg-success-subtle rounded-3 border-start border-success border-4">
-                             <h3 class="fw-bold text-success mb-2">Higher Secondary Certificate</h3>
-                             <h5 class="text-dark mb-0">Comilla Victoria Govt Collage,Comilla</h5>
-                        </div>
-                         <div class="ps-2">
-                            <p class="lead text-dark">Major in Science stream featuring advanced Mathematics, Physics, and Chemistry.</p>
-                             <hr class="my-4 text-muted opacity-25">
-                             <h6 class="fw-bold text-uppercase text-secondary ls-wider small mb-3">Key Achievements</h6>
-                            <div class="d-flex align-items-start mb-3">
-                                <div class="me-3 mt-1 text-success fw-bold">✓</div>
-                                <div>GPA: 5.00/5.00</div>
+                            <p class="mb-1 small opacity-75">Bachelor's Degree</p>
+                        </a>
+                        
+                        <a class="list-group-item list-group-item-action p-3 p-lg-4 border-0 border-start border-4 border-transparent" id="list-college-list" data-bs-toggle="list" href="#list-college" role="tab" aria-controls="list-college">
+                            <div class="d-flex w-100 justify-content-between align-items-center">
+                                <h5 class="mb-1 fw-bold text-dark fs-6 fs-lg-5">College</h5>
+                                <span class="badge bg-light text-dark rounded-pill border">2019-21</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <div class="tab-pane fade" id="list-school" role="tabpanel" aria-labelledby="list-school-list">
-                        <div class="p-4 mb-4 bg-info-subtle rounded-3 border-start border-info border-4">
-                             <h3 class="fw-bold text-info-emphasis mb-2">Secondary School Certificate</h3>
-                             <h5 class="text-dark mb-0">Obaidul Hoque High School,Teguria</h5>
-                        </div>
-                        <div class="ps-2">
-                            <p class="lead text-dark">Completed foundational education with a focus on science and mathematics.</p>
-                            <hr class="my-4 text-muted opacity-25">
-                             <h6 class="fw-bold text-uppercase text-secondary ls-wider small mb-3">Key Achievements</h6>
-                            <div class="d-flex align-items-start mb-3">
-                                <div class="me-3 mt-1 text-info fw-bold">✓</div>
-                                <div>GPA in SSC: 5.00/5.00</div>
+                            <p class="mb-1 small opacity-75">Higher Secondary</p>
+                        </a>
+                        
+                        <a class="list-group-item list-group-item-action p-3 p-lg-4 border-0 border-start border-4 border-transparent" id="list-school-list" data-bs-toggle="list" href="#list-school" role="tab" aria-controls="list-school">
+                             <div class="d-flex w-100 justify-content-between align-items-center">
+                                <h5 class="mb-1 fw-bold text-dark fs-6 fs-lg-5">School</h5>
+                                <span class="badge bg-light text-dark rounded-pill border">2014-19</span>
                             </div>
-                        </div>
+                            <p class="mb-1 small opacity-75">Secondary Education</p>
+                        </a>
                     </div>
                 </div>
+
+                <div class="col-md-8">
+                    <div class="tab-content p-4 p-md-5 bg-white rounded-3 shadow-sm h-100">
+                        
+                        <div class="tab-pane fade show active" id="list-uni" role="tabpanel" aria-labelledby="list-uni-list">
+                            <div class="p-3 p-lg-4 mb-4 bg-primary-subtle rounded-3 border-start border-primary border-4">
+                                 <h3 class="fw-bold text-primary mb-2 fs-4">B.Sc. in Information And Communication Technology</h3>
+                                 <h5 class="text-dark mb-0 fs-6">Mawlana Bhashani Science And Technology University</h5>
+                            </div>
+
+                            <div class="ps-2">
+                                <hr class="my-4 text-muted opacity-25">
+                                <h6 class="fw-bold text-uppercase text-secondary ls-wider small mb-3">Key Achievements</h6>
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="me-3 mt-1 text-primary fw-bold">✓</div>
+                                    <div>CGPA: 3.76 / 4.0</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-pane fade" id="list-college" role="tabpanel" aria-labelledby="list-college-list">
+                            <div class="p-3 p-lg-4 mb-4 bg-success-subtle rounded-3 border-start border-success border-4">
+                                 <h3 class="fw-bold text-success mb-2 fs-4">Higher Secondary Certificate</h3>
+                                 <h5 class="text-dark mb-0 fs-6">Comilla Victoria Govt Collage,Comilla</h5>
+                            </div>
+                             <div class="ps-2">
+                                <p class="lead text-dark fs-6">Major in Science stream featuring advanced Mathematics, Physics, and Chemistry.</p>
+                                 <hr class="my-4 text-muted opacity-25">
+                                 <h6 class="fw-bold text-uppercase text-secondary ls-wider small mb-3">Key Achievements</h6>
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="me-3 mt-1 text-success fw-bold">✓</div>
+                                    <div>GPA: 5.00/5.00</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="list-school" role="tabpanel" aria-labelledby="list-school-list">
+                            <div class="p-3 p-lg-4 mb-4 bg-info-subtle rounded-3 border-start border-info border-4">
+                                 <h3 class="fw-bold text-info-emphasis mb-2 fs-4">Secondary School Certificate</h3>
+                                 <h5 class="text-dark mb-0 fs-6">Obaidul Hoque High School,Teguria</h5>
+                            </div>
+                            <div class="ps-2">
+                                <p class="lead text-dark fs-6">Completed foundational education with a focus on science and mathematics.</p>
+                                <hr class="my-4 text-muted opacity-25">
+                                 <h6 class="fw-bold text-uppercase text-secondary ls-wider small mb-3">Key Achievements</h6>
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="me-3 mt-1 text-info fw-bold">✓</div>
+                                    <div>GPA in SSC: 5.00/5.00</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
+</div>
 </section>
 
 
-<section class="Project my-5" id="project" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
-<div class="container">
-  <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="500">Project</h1><hr class="w-50 m-auto my-4">
+<section class="Project py-5" id="project" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
+<div class="container mb-5">
+  <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="300">Project</h1><hr class="w-50 m-auto my-4">
 </div>
 <div class="container py-4">
         
@@ -257,17 +262,16 @@
             </div>
         </div>
 
-        <!-- Checkers Game Card -->
+        <!-- Checkers Game Card (Fixed Grid 12 for mobile, 7 for PC) -->
         <div class="card bg-dark text-white border-0 shadow-lg rounded-4 overflow-hidden mb-5">
     <div class="row g-0">
-        <div class="col-7 position-relative" style="min-height: 400px;">
+        <div class="col-12 col-md-7" style="min-height: 300px;">
             <img src="image/Gemini_Generated_Image_ihwt7oihwt7oihwt.png" 
-                 class="img-fluid h-100 object-fit-cover position-absolute top-0 start-0" data-aos="zoom-out-right"data-aos-duration="2000"
-                 style="width: 85%;" 
+                 class="img-fluid w-100 h-100 object-fit-cover" data-aos="zoom-out-right" data-aos-duration="2000"
                  alt="Hero Project Screenshot">
                  </div>
         
-        <div class="col-5 p-3 p-md-5 d-flex flex-column justify-content-center">
+        <div class="col-12 col-md-5 p-4 p-md-5 d-flex flex-column justify-content-center">
             <div class="mb-3">
                 <span class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle rounded-pill text-uppercase ls-wider fw-bold px-2 px-md-3 py-2">Featured Project</span>
             </div>
@@ -280,7 +284,7 @@
             </div>
             
             <div class="d-flex gap-3">
-                <a href="https://github.com/MD-Alamin22/Checkers-Game" class="btn btn-outline-light btn-lg px-3 px-md-4 rounded-pill fw-bold fs-6 fs-md-5"data-aos="zoom-out-left" target="_blank"  rel="noopener noreferrer">
+                <a href="https://github.com/MD-Alamin22/Checkers-Game" class="btn btn-outline-light btn-lg px-3 px-md-4 rounded-pill fw-bold fs-6 fs-md-5" data-aos="zoom-out-left" target="_blank"  rel="noopener noreferrer">
                     <i class="fab fa-github me-2"></i>Source
                 </a>
             </div>
@@ -288,20 +292,18 @@
     </div>
 </div>
 
-        <!-- Cipher Project Card -->
+        <!-- Cipher Project Card (Fixed Grid) -->
         <div class="card border-0 shadow-lg rounded-4 overflow-hidden mb-5" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: #ffffff;">
-            <div class="row g-0 flex-row-reverse">
-                <div class="col-md-7 position-relative" style="min-height: 400px; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.1);">
-                    <!-- Cryptography thematic image from Unsplash -->
+            <div class="row g-0 flex-md-row-reverse">
+                <div class="col-12 col-md-7" style="min-height: 300px; background: rgba(0,0,0,0.1);">
                     <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1000&auto=format&fit=crop" 
-                         class="img-fluid h-100 object-fit-cover position-absolute top-0 start-0" 
+                         class="img-fluid w-100 h-100 object-fit-cover" 
                          data-aos="zoom-out-left" 
                          data-aos-duration="2000"
-                         style="width: 100%;" 
                          alt="Cryptography Cipher Image">
                 </div>
                 
-                <div class="col-md-5 p-4 p-md-5 d-flex flex-column justify-content-center">
+                <div class="col-12 col-md-5 p-4 p-md-5 d-flex flex-column justify-content-center">
                     <div class="mb-3">
                         <span class="badge rounded-pill text-uppercase fw-bold px-3 py-2" style="background-color: rgba(255, 255, 255, 0.2); color: #ffffff; border: 1px solid rgba(255,255,255,0.4); letter-spacing: 1px;">Featured Project</span>
                     </div>
@@ -323,16 +325,19 @@
             </div>
         </div>
 
-        <div class="row g-5"> <div class="col-12">
+        <div class="row g-5"> 
+            <div class="col-12">
                 <div class="card border-0 shadow-sm rounded-4 overflow-hidden bg-white">
                     <div class="row g-0 align-items-center">
-                        <img src="image/Screenshot 2025-12-10 171156.png"
-     class="object-fit-cover" data-aos="zoom-out-left"data-aos-duration="2000"
-     style="width: 50%; height: 50%;">
+                        <!-- Wrapped image in col to fix alignment issues -->
+                        <div class="col-12 col-md-6" style="min-height: 250px;">
+                            <img src="image/Screenshot 2025-12-10 171156.png"
+                                 class="img-fluid w-100 h-100 object-fit-cover" data-aos="zoom-out-left" data-aos-duration="2000" alt="OS Project">
+                        </div>
 
-                        <div class="col-md-6 p-4 p-lg-5">
-                            <h4 class="fw-bold fs-2">Operating System Algorithm Calculator</h4>
-                            <p class="text-secondary my-3 fs-5">A simple and efficient Operating System Algorithm Calculator designed to compute scheduling algorithms quickly and accurately.</p>
+                        <div class="col-12 col-md-6 p-4 p-lg-5">
+                            <h4 class="fw-bold fs-3 fs-md-2">Operating System Algorithm Calculator</h4>
+                            <p class="text-secondary my-3 fs-6 fs-md-5">A simple and efficient Operating System Algorithm Calculator designed to compute scheduling algorithms quickly and accurately.</p>
                             
                              <div class="d-flex flex-wrap gap-2 mb-4 opacity-75">
                                 <span class="badge bg-light text-dark border px-3 py-2 rounded-pill">HTML</span>
@@ -340,10 +345,9 @@
                                 <span class="badge bg-light text-dark border px-3 py-2 rounded-pill">JavaScript</span>
                             </div>
                             
-                             <a href="https://github.com/MD-Alamin22/Operating_System_Algorithm_Calculator"class="icon-link icon-link-hover fw-bold text-primary text-decoration-none"target="_blank"rel="noopener noreferrer"> View Source
-                              <i class="fas fa-arrow-right mb-1"></i>
+                             <a href="https://github.com/MD-Alamin22/Operating_System_Algorithm_Calculator" class="icon-link icon-link-hover fw-bold text-primary text-decoration-none" target="_blank" rel="noopener noreferrer"> View Source
+                              <i class="bi bi-arrow-right mb-1"></i>
                             </a>
-
                         </div>
                     </div>
                 </div>
@@ -352,13 +356,12 @@
              <div class="col-12">
                  <div class="card border-0 shadow-sm rounded-4 overflow-hidden bg-white">
                     <div class="row g-0 align-items-center flex-md-row-reverse">
-                        <div class="col-md-6">
-                             <img src="image/Screenshot 2025-12-10 171717.png" class="img-fluid w-100 h-100 object-fit-cover"  data-aos="fade-right" data-aos-offset="500"
-     data-aos-easing="ease-in-sine"alt="Project 3" style="min-height: 300px;">
+                        <div class="col-12 col-md-6" style="min-height: 250px;">
+                             <img src="image/Screenshot 2025-12-10 171717.png" class="img-fluid w-100 h-100 object-fit-cover"  data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine" alt="Birthday Project">
                         </div>
-                        <div class="col-md-6 p-4 p-lg-5">
-                            <h4 class="fw-bold fs-2">Birthday Management System</h4>
-                            <p class="text-secondary my-3 fs-5">A simple and efficient Birthday Management System that stores, tracks, and reminds users of upcoming birthdays with an easy-to-use interface.</p>
+                        <div class="col-12 col-md-6 p-4 p-lg-5">
+                            <h4 class="fw-bold fs-3 fs-md-2">Birthday Management System</h4>
+                            <p class="text-secondary my-3 fs-6 fs-md-5">A simple and efficient Birthday Management System that stores, tracks, and reminds users of upcoming birthdays with an easy-to-use interface.</p>
                             
                              <div class="d-flex flex-wrap gap-2 mb-4 opacity-75">
                                 <span class="badge bg-light text-dark border px-3 py-2 rounded-pill">Java</span>
@@ -366,25 +369,23 @@
                             
                              <a href="https://github.com/MD-Alamin22/Birthday-Management-System" target="_blank" class="icon-link icon-link-hover fw-bold text-primary text-decoration-none">
                              View Source
-                              <i class="fas fa-arrow-right mb-1"></i>
+                              <i class="bi bi-arrow-right mb-1"></i>
                             </a>
-
                         </div>
                     </div>
                 </div>
             </div>
+            
             <div class="col-12">
                 <div class="card border-0 shadow-sm rounded-4 overflow-hidden bg-white">
                     <div class="row g-0 align-items-center">
-                        <img src="image/Screenshot 2025-12-10 210434.png"
-     class="object-fit-cover"data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000"
-     style="width: 50%; height: 50%;">
-
-                        <div class="col-md-6 p-4 p-lg-5">
-                            <h4 class="fw-bold fs-2">My Portfolio</h4>
-                            <p class="text-secondary my-3 fs-5">A portfolio is a personal collection that showcases your best work, skills, and achievements in a clean and professional way.
+                        <div class="col-12 col-md-6" style="min-height: 250px;">
+                            <img src="image/Screenshot 2025-12-10 210434.png"
+                                 class="img-fluid w-100 h-100 object-fit-cover" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000" alt="Portfolio Image">
+                        </div>
+                        <div class="col-12 col-md-6 p-4 p-lg-5">
+                            <h4 class="fw-bold fs-3 fs-md-2">My Portfolio</h4>
+                            <p class="text-secondary my-3 fs-6 fs-md-5">A portfolio is a personal collection that showcases your best work, skills, and achievements in a clean and professional way.
                               I created this portfolio using Bootstrap 5 to make it clean, responsive, and professional.
                             </p>
                             
@@ -399,21 +400,22 @@
                 </div>
             </div>
 
-        </div> </div>
+        </div> 
+</div>
 </section>
 
 
-<section class="Contact my-5" id="contact" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
-<div class="container">
-  <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="500">Contact</h1><hr class="w-50 m-auto my-4">
+<section class="Contact py-5" id="contact" style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);">
+<div class="container mb-5">
+  <h1 class="text-center fruktur-regular" data-aos="zoom-out-down" data-aos-offset="300">Contact</h1><hr class="w-50 m-auto my-4">
 </div>
-<div class="container py-5">
+<div class="container py-4">
         
         <div class="row justify-content-center mb-5">
             
         <div class="row g-4">
             
-            <div class="col-md-4">
+            <div class="col-12 col-md-4">
                 <a href="mailto:it22020@mbstu.ac.bd" class="text-decoration-none">
                     <div class="card h-100 border-0 shadow-sm p-4 text-center contact-card rounded-4">
     <div class="card-body">
@@ -421,35 +423,35 @@
             <i class="bi bi-envelope-at-fill fs-1"></i> 
         </div>
         
-        <h4 class="fw-bold text-dark">Email Us</h4>
-        <span class="text-primary fw-bold">it22020@mbstu.ac.bd <i class="bi bi-arrow-right ms-1"></i></span>
+        <h4 class="fw-bold text-dark fs-5">Email Us</h4>
+        <span class="text-primary fw-bold text-break">it22020@mbstu.ac.bd <i class="bi bi-arrow-right ms-1"></i></span>
     </div>
 </div>
                 </a>
             </div>
 
-            <div class="col-md-4">
+            <div class="col-12 col-md-4">
                 <a href="tel:01889834147" class="text-decoration-none">
                     <div class="card h-100 border-0 shadow-sm p-4 text-center contact-card rounded-4">
                         <div class="card-body">
                             <div class="icon-wrapper bg-light text-primary rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px; transition: 0.3s;">
                                 <i class="bi bi-telephone-fill fs-2"></i>
                             </div>
-                            <h4 class="fw-bold text-dark">Call</h4>
+                            <h4 class="fw-bold text-dark fs-5">Call</h4>
                             <span class="text-primary fw-bold">01889834147<i class="bi bi-arrow-right ms-1"></i></span>
                         </div>
                     </div>
                 </a>
             </div>
 
-           <div class="col-md-4">
+           <div class="col-12 col-md-4">
     <a href="https://goo.gl/maps/YOUR_GOOGLE_MAPS_LINK_HERE" target="_blank" class="text-decoration-none">
         <div class="card h-100 border-0 shadow-sm p-4 text-center contact-card rounded-4">
             <div class="card-body">
                 <div class="icon-wrapper bg-light text-primary rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px; transition: 0.3s;">
                     <i class="bi bi-geo-alt-fill fs-2"></i>
                 </div>
-                <h4 class="fw-bold text-dark">Visit Me</h4>
+                <h4 class="fw-bold text-dark fs-5">Visit Me</h4>
                 <span class="text-primary fw-bold">Tangail, Bangladesh <i class="bi bi-arrow-right ms-1"></i></span>
             </div>
         </div>
@@ -473,6 +475,7 @@
         </div>
 
     </div>
+</section>
 
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
         integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
